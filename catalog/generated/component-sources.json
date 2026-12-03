@@ -373,6 +373,46 @@
     },
     {
       "providerId": "shadcn-ui",
+      "path": "apps/v4/registry/__components__/ui-sdk-luma.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "shadcn-ui",
+      "path": "apps/v4/registry/__components__/ui-sdk-lyra.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "shadcn-ui",
+      "path": "apps/v4/registry/__components__/ui-sdk-maia.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "shadcn-ui",
+      "path": "apps/v4/registry/__components__/ui-sdk-mira.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "shadcn-ui",
+      "path": "apps/v4/registry/__components__/ui-sdk-nova.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "shadcn-ui",
+      "path": "apps/v4/registry/__components__/ui-sdk-rhea.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "shadcn-ui",
+      "path": "apps/v4/registry/__components__/ui-sdk-sera.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "shadcn-ui",
+      "path": "apps/v4/registry/__components__/ui-sdk-vega.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "shadcn-ui",
       "path": "apps/v4/registry/__index__.tsx",
       "sourceType": "registry"
     },
@@ -429,6 +469,11 @@
     {
       "providerId": "shadcn-ui",
       "path": "apps/v4/registry/bases/__components__/radix.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "shadcn-ui",
+      "path": "apps/v4/registry/bases/__components__/ui-sdk.tsx",
       "sourceType": "registry"
     },
     {
@@ -913,52 +958,7 @@
     },
     {
       "providerId": "shadcn-ui",
-      "path": "apps/v4/registry/bases/aria/blocks/sidebar-01/components/version-switcher.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "shadcn-ui",
       "path": "apps/v4/registry/bases/aria/blocks/sidebar-01/page.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "shadcn-ui",
-      "path": "apps/v4/registry/bases/aria/blocks/sidebar-02/components/app-sidebar.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "shadcn-ui",
-      "path": "apps/v4/registry/bases/aria/blocks/sidebar-02/components/search-form.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "shadcn-ui",
-      "path": "apps/v4/registry/bases/aria/blocks/sidebar-02/components/version-switcher.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "shadcn-ui",
-      "path": "apps/v4/registry/bases/aria/blocks/sidebar-02/page.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "shadcn-ui",
-      "path": "apps/v4/registry/bases/aria/blocks/sidebar-03/components/app-sidebar.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "shadcn-ui",
-      "path": "apps/v4/registry/bases/aria/blocks/sidebar-03/page.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "shadcn-ui",
-      "path": "apps/v4/registry/bases/aria/blocks/sidebar-04/components/app-sidebar.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "shadcn-ui",
-      "path": "apps/v4/registry/bases/aria/blocks/sidebar-04/page.tsx",
       "sourceType": "registry"
     },
     {
