@@ -10,9 +10,9 @@
       "license": "Check upstream repository",
       "cachePresent": true,
       "branch": "main",
-      "revision": "2f5d1079d7401716c2fc6f49a7fa4e0974c28e61",
+      "revision": "dd50aa80080529ed23ef8e5a908e3fbd298ce625",
       "counts": {
-        "styleSources": 84,
+        "styleSources": 134,
         "registryFiles": 0,
         "docsFiles": 0
       },
@@ -33,9 +33,19 @@
           "contentHash": "sha256:1d225e511213044d3c705bde50265ad010932bfd8a15740a144dd4f480128889"
         },
         {
+          "path": "design-md/algolia/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:a18f43e4a0f64829e2643fde44f819410a65ea7a20340f600cf4015c5a2d4108"
+        },
+        {
           "path": "design-md/aljazeera/DESIGN.md",
           "sourceType": "design-md",
           "contentHash": "sha256:37614fc72658ffa30faca01049bd1efa8a9baafa4750501405eeea66f149466a"
+        },
+        {
+          "path": "design-md/anthropic/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:4dc13ad8ce02ba5d4c19492fb68371945fec7d7ea1b25b6aa4a392b18b2890b1"
         },
         {
           "path": "design-md/apple/DESIGN.md",
@@ -43,9 +53,24 @@
           "contentHash": "sha256:83fbc614443a9b3d7569e9956a43e7b8740f9d0f939f58b8154f7a7cec3002b2"
         },
         {
+          "path": "design-md/arc/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:110a3ea874a631ec18ff415634f3494d1c7b02bcfaa6bb491bbd030d4a4c5287"
+        },
+        {
+          "path": "design-md/basecamp/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:5f3dd3f563e05a6994dd1dd1d896b3dc60becea926e404e6167976dc16cba97b"
+        },
+        {
           "path": "design-md/binance/DESIGN.md",
           "sourceType": "design-md",
           "contentHash": "sha256:378ff97d568ccbc316519b9d45a29d6649ed8961c9c486c3ed4cea7501d72371"
+        },
+        {
+          "path": "design-md/bitbucket/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:a33c1ac43f3c4cd38788003933130c93d3a9c9691e44975dfc568fc4027432e8"
         },
         {
           "path": "design-md/bmw-m/DESIGN.md",
@@ -66,6 +91,21 @@
           "path": "design-md/cal/DESIGN.md",
           "sourceType": "design-md",
           "contentHash": "sha256:8cd21b7d67e94c899843d517f4b426e4fee33d47354a433d6a63ebcf79d5a654"
+        },
+        {
+          "path": "design-md/character/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:eed55fd768502058846e32f7ba25423393d62bb09f26bb1929debb024f9c5b6d"
+        },
+        {
+          "path": "design-md/chase/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:39714c3cf7a9eee76d997a0dc04cdd75c8e17367ea0ce4bc0da623947532f0b5"
+        },
+        {
+          "path": "design-md/circleci/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:3143afd66184ebb15089ab63f280ab5ef94aac314c04817b4d67f1444a8f1b8a"
         },
         {
           "path": "design-md/claude/DESIGN.md",
@@ -103,14 +143,39 @@
           "contentHash": "sha256:a3db9b3019dc2f514fdee7cd0ca0a5232c0bd0119e23178e8eebaf6916258d9d"
         },
         {
+          "path": "design-md/databricks/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:a2dbd34d69b113df580bac3b5a35991905ca6d68ffeaf71f56c2abea7edf95ed"
+        },
+        {
+          "path": "design-md/deepseek/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:b82600e89950e0bdca21cefce5f5c997bdb749bc2055ed3532b78800ddc0c880"
+        },
+        {
           "path": "design-md/dell-1996/DESIGN.md",
           "sourceType": "design-md",
           "contentHash": "sha256:e186c614b1223fe7015670472ac6bc84b5b3fdd5de5325b3ce5bfb7fbe9c8d6e"
         },
         {
+          "path": "design-md/deloitte/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:08252e901a83ff66a75540f566f7736483a3982225e4e4c88088ab8bf2104827"
+        },
+        {
           "path": "design-md/dji/DESIGN.md",
           "sourceType": "design-md",
           "contentHash": "sha256:c8a57520b87286869a88cdd2c07f21080ebda9fb3eee315b11d95c752582c1a9"
+        },
+        {
+          "path": "design-md/docker/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:2b773b97a21436f50873139865348541f2a9bcba001544ac0a09070b8d8df01b"
+        },
+        {
+          "path": "design-md/dribbble/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:694910453ace5c1a8f1445bdfec5654d874a9dd9db8769031ee90dcb8b527adc"
         },
         {
           "path": "design-md/elevenlabs/DESIGN.md",
@@ -138,6 +203,36 @@
           "contentHash": "sha256:a5d47dddacf5a04577cec0be6fe0fc53b7402254c7686874af3e59bcc7588cb4"
         },
         {
+          "path": "design-md/gamma/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:a14988b87351f8176f51bb3684b9557b88ebb3dc2ffa1816090a07239647a139"
+        },
+        {
+          "path": "design-md/gemini/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:7643bf46e1286786fc133481d05f501fc1515180b1b72cd73c3585e204c8c74f"
+        },
+        {
+          "path": "design-md/ghost/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:a38e0be87f38c296247a0bd0459406c7026b2fde7d74a5ba7e4a9e24a342f400"
+        },
+        {
+          "path": "design-md/gitbook/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:7c6e34b935470065efdda5b0299896755ef529ed212b0917c684954757e98df0"
+        },
+        {
+          "path": "design-md/github/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:13b1a4816cb5ccedf4003238ddd1049fd8764ba7b9941bf6ca1a9fb10c52c358"
+        },
+        {
+          "path": "design-md/gitlab/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:d70969ae8affad227f678ee7a5959ed22e7166b876354ff682e2f73aac8d5a97"
+        },
+        {
           "path": "design-md/hashicorp/DESIGN.md",
           "sourceType": "design-md",
           "contentHash": "sha256:d2df9be72d867e48d318fd18db04e60a78357c27e392ab921fc2ba7f46951442"
@@ -148,6 +243,11 @@
           "contentHash": "sha256:4c9a248046684bdde5311a0c9881814f50e2381c2b0f3c75b02a35fc64bc8bb8"
         },
         {
+          "path": "design-md/huggingface/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:37c836fa1a62045253c5450600a803b3bfd7746f37d34727ed1c23072088f176"
+        },
+        {
           "path": "design-md/ibm/DESIGN.md",
           "sourceType": "design-md",
           "contentHash": "sha256:46f6fd65b5e7524fed1133b9b3c0dd619f9a0f145fbb2b87f3675c701a88f3bd"
@@ -156,6 +256,11 @@
           "path": "design-md/intercom/DESIGN.md",
           "sourceType": "design-md",
           "contentHash": "sha256:962be23cd947e87a86b2ffbc0440e9d0808243a6ef3af2aa04e8e7cc04d48ba3"
+        },
+        {
+          "path": "design-md/jenkins/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:2095cd5e7652741f6d71a027288b7132c5e11e73fd2d70d0a6017bec6a89f1e3"
         },
         {
           "path": "design-md/jobright/DESIGN.md",
@@ -173,9 +278,19 @@
           "contentHash": "sha256:9aa68c53b481a0befdf72859db5625f85454122294509989aa58414aaee04b34"
         },
         {
+          "path": "design-md/langchain/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:32d5bf2dbaa2374e338227ef063950e8c93ee21e70ba2449855d408c1de96050"
+        },
+        {
           "path": "design-md/linear.app/DESIGN.md",
           "sourceType": "design-md",
           "contentHash": "sha256:30bd30e72c48a16e4bdbd010f2d1c85fab657c6fae3cc85389399aab10f9cb5f"
+        },
+        {
+          "path": "design-md/loom/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:fd7db1b91ac78b49ac19502ad2bc2eb0e424a21fea927fbbca40969e7d447e8f"
         },
         {
           "path": "design-md/lovable/DESIGN.md",
@@ -188,6 +303,11 @@
           "contentHash": "sha256:e76ceaa187f43bd24b8338d2b2314e71e9225b36492e40f32a55782281a10437"
         },
         {
+          "path": "design-md/mckinsey/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:d7052c09ccbf64a001cc1dd18c428bcf8c6761393370851f328b37a4263824a4"
+        },
+        {
           "path": "design-md/mercury/DESIGN.md",
           "sourceType": "design-md",
           "contentHash": "sha256:dabb3683422a9841369b0db53ff13ed375b0b6f019157a5c90e9fca165cc111f"
@@ -196,6 +316,11 @@
           "path": "design-md/meta/DESIGN.md",
           "sourceType": "design-md",
           "contentHash": "sha256:306dfad97c006d47b134fb0dbd55ff68d3baa526844d6eb37346373c9ef35339"
+        },
+        {
+          "path": "design-md/midjourney/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:54a20b3c30d41502b1e2b4f15b17f0d30fc8e67ffe3dc31bff6ebe307c55609e"
         },
         {
           "path": "design-md/minimax/DESIGN.md",
@@ -218,6 +343,16 @@
           "contentHash": "sha256:40e2c692d72c54bae1e43446e2d059b71d773668d39d71ccb7ededa9fa07d145"
         },
         {
+          "path": "design-md/mixpanel/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:b6794899dc9abaf659021c18249039e8a6600d8b9baff3e6acca5d06f77ebd3a"
+        },
+        {
+          "path": "design-md/monday/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:cd4032a3d605c1776a08cbdd733cd60dd463e1e29c9f88fc38e7d2cbf73733f9"
+        },
+        {
           "path": "design-md/mongodb/DESIGN.md",
           "sourceType": "design-md",
           "contentHash": "sha256:4523f10efd5ccd46f9aeac3b98626e24bcf907bc0c1e46500cb0e3920f932e71"
@@ -231,6 +366,11 @@
           "path": "design-md/nerdwallet/DESIGN.md",
           "sourceType": "design-md",
           "contentHash": "sha256:478475273beb642f0661fb1aef7107bac5cde69250794bc148b28ee2c61960c7"
+        },
+        {
+          "path": "design-md/netlify/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:8cabce6204145e2ec9ab9a358532c7b0ed2fabd22af078e14388ad8fb13538c4"
         },
         {
           "path": "design-md/nike/DESIGN.md",
@@ -248,6 +388,11 @@
           "contentHash": "sha256:fa9d6e78216d8f3e5d3990709ca2de6bc2e268e945bb94f255fd1bfb15455266"
         },
         {
+          "path": "design-md/nuxt/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:534c612c7a4db88aee3b6c1263d92c5a8ad800fd350509ab0a894e7ccca7a813"
+        },
+        {
           "path": "design-md/nvidia/DESIGN.md",
           "sourceType": "design-md",
           "contentHash": "sha256:d649be85daf075c98a17071e707e3901c6e19150044a81716acd01ef1169cc83"
@@ -256,6 +401,11 @@
           "path": "design-md/ollama/DESIGN.md",
           "sourceType": "design-md",
           "contentHash": "sha256:3f36f897e5aad870344dd97e282c8f125ad208dc99449bb08dd38b9259d2f451"
+        },
+        {
+          "path": "design-md/openai/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:9f758c5bcf24f7bbb226a164b659c828f076d6b8b7edca49ca6a5ddd7245192e"
         },
         {
           "path": "design-md/opencode.ai/DESIGN.md",
@@ -273,9 +423,29 @@
           "contentHash": "sha256:8674dbeb48bf7e3ff5271e79a6222084118ba1630db4a2199d1492568850fa08"
         },
         {
+          "path": "design-md/palantir/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:e204a1203ce06d17fcccb9f2d8d5709ad3866beab84ad80023ac10d462119eb5"
+        },
+        {
+          "path": "design-md/paypal/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:e25883279aa0d17fa9fc638020ac8ed26e470670fc8edcac02e4552692ea8da3"
+        },
+        {
+          "path": "design-md/perplexity/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:b38558853e1d0a9674a92a929125d1102a4a1d83d7be99c107304fd1183e83b5"
+        },
+        {
           "path": "design-md/pinterest/DESIGN.md",
           "sourceType": "design-md",
           "contentHash": "sha256:26a202fd244e9213d5e2475d81581828da1dd97e089e44639d9783d04f96e4a8"
+        },
+        {
+          "path": "design-md/planetscale/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:8650bd2ae5ceaca24b0d2d23c3b995d34e832122f12edc8625ff4b3ba4a6516f"
         },
         {
           "path": "design-md/playstation/DESIGN.md",
@@ -286,6 +456,16 @@
           "path": "design-md/posthog/DESIGN.md",
           "sourceType": "design-md",
           "contentHash": "sha256:01f497f751d56296bfcd5eb8806325a4bb4786d364941ec6e65c65fa9ee6d362"
+        },
+        {
+          "path": "design-md/prisma/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:63dfc91e799dc987a15af825c1b7a615d51d5a4b70dea40974795e35e8a6b666"
+        },
+        {
+          "path": "design-md/ramp/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:ccad6e0129e50f0a339e22224670e84a4d7835a3033931372cbef990b9022579"
         },
         {
           "path": "design-md/raycast/DESIGN.md",
@@ -303,9 +483,19 @@
           "contentHash": "sha256:c22062d7b4174bf9ced7bc61c48389086cf6eed96a958e098ee70389893b0a15"
         },
         {
+          "path": "design-md/replit/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:a6a30dcdd66f2b50480404eb9cc8030802b8c38674e6eebf60627e0336c1a76a"
+        },
+        {
           "path": "design-md/resend/DESIGN.md",
           "sourceType": "design-md",
           "contentHash": "sha256:99536f1b2380511a539f7f3466d46d351e4bf35a5af0c0df395bdc20af05c9be"
+        },
+        {
+          "path": "design-md/retool/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:d4e0efba9e26856c61e423d734994d0897d20f9b2ed3eef276e3475c2284b1a4"
         },
         {
           "path": "design-md/revolut/DESIGN.md",
@@ -338,9 +528,19 @@
           "contentHash": "sha256:495e89b8d0a1848ded013c040f7a2ae62077e9d87fc4385350e25dee02ccdb38"
         },
         {
+          "path": "design-md/sketch/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:7bf9a0b1cbc73d7fc2c92114f2dceed8102ab649743796f6219d70257684e83b"
+        },
+        {
           "path": "design-md/slack/DESIGN.md",
           "sourceType": "design-md",
           "contentHash": "sha256:03cb243015a2e11d0faf05caba7f3d0c7fda6839b1f5ce707a23e8d46d1a11bd"
+        },
+        {
+          "path": "design-md/snowflake/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:7c4500f04df3476e6490976cdc1248d02025b01a76af192ac814653a0b5c3302"
         },
         {
           "path": "design-md/spacex/DESIGN.md",
@@ -353,14 +553,29 @@
           "contentHash": "sha256:72e964a6cf551d0603f9854f2f42ee08e97ad4d9e17e037f50f6233508288295"
         },
         {
+          "path": "design-md/squareup/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:3d63019d59f2e6f17b5244a4eb4c8ed55cc511e7e53a54019ecb3a57b3753fee"
+        },
+        {
           "path": "design-md/starbucks/DESIGN.md",
           "sourceType": "design-md",
           "contentHash": "sha256:e20338ee10226c63cf2588207288c08e12d60754a53f681657adaf364dfe8fa7"
         },
         {
+          "path": "design-md/storybook/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:0615ee0b5048745215b8a42fee63edfa740b6a4caf626b1735ef79596c38d9d9"
+        },
+        {
           "path": "design-md/stripe/DESIGN.md",
           "sourceType": "design-md",
           "contentHash": "sha256:5c8806b7dd3e0c2554ccba9d1e2a7c78e7c6e50e44fcf6ff5daea6026f8a9ed9"
+        },
+        {
+          "path": "design-md/suno/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:e38b83820c80b8036a3cd71b03e4915c7ab47bb23b37a736f504cc366b972c17"
         },
         {
           "path": "design-md/supabase/DESIGN.md",
@@ -373,6 +588,16 @@
           "contentHash": "sha256:3640298bd2957aee80ce88eb465a7541ba835ec105cba364a6a621d885c7f34f"
         },
         {
+          "path": "design-md/svelte/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:63fc3efd1c5823941527dae84024c10999c783862bcce0c84dd6c7f4a344cf42"
+        },
+        {
+          "path": "design-md/tailwindcss/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:c3e9249e4aaa277a28085079c23d36dbf3b12a96ca962b51e059076823e081b4"
+        },
+        {
           "path": "design-md/tesla/DESIGN.md",
           "sourceType": "design-md",
           "contentHash": "sha256:19f2f7e6073d708f46d2512e6bab3c7c417cf2b4d9f57ff6ec6f2e056ea942b0"
@@ -381,6 +606,16 @@
           "path": "design-md/theverge/DESIGN.md",
           "sourceType": "design-md",
           "contentHash": "sha256:5da2c3116e6845826b043ac115a80896a399efda2cebc0188981fba2ef9bb526"
+        },
+        {
+          "path": "design-md/threads/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:4a00346edc664fd0e2cfd54e2e85774a1a2cd30da04f9b184e9c0756dcba5413"
+        },
+        {
+          "path": "design-md/todoist/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:0be6ff3182724ff0fc805c9d8cab5bcf224daa2de1fb23e7f6dd00f4091f2f41"
         },
         {
           "path": "design-md/together.ai/DESIGN.md",
@@ -393,9 +628,19 @@
           "contentHash": "sha256:f30d2257d2d090790332d00ccb16cd2516c3c6008be61ad2ce83c4e991bcc803"
         },
         {
+          "path": "design-md/v0/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:24b4072237e43242667cf2f04102fc36488bd0bc55355552666c6598213b1632"
+        },
+        {
           "path": "design-md/vercel/DESIGN.md",
           "sourceType": "design-md",
           "contentHash": "sha256:d0951b93c2b4ce9840c715c9f9b3e58a386c6c58ae5cc0f804dec3b116b95bd8"
+        },
+        {
+          "path": "design-md/vite/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:ddec49468d57259da41b3d11bff8518f13d0f2c33f4a849b1f1e20c522ab964d"
         },
         {
           "path": "design-md/vodafone/DESIGN.md",
@@ -431,6 +676,11 @@
           "path": "design-md/x.ai/DESIGN.md",
           "sourceType": "design-md",
           "contentHash": "sha256:9c9ef45d8c0c3b9a7622833cdff8bd125ed6bf296a82cc7274215276706e52eb"
+        },
+        {
+          "path": "design-md/ysl/DESIGN.md",
+          "sourceType": "design-md",
+          "contentHash": "sha256:61ec5add8245f1500ffed10c27a3b1266b422af1d3a59e2ee96c524067050e75"
         },
         {
           "path": "design-md/zapier/DESIGN.md",
@@ -469,7 +719,7 @@
       "license": "MIT",
       "cachePresent": true,
       "branch": "main",
-      "revision": "c1ead5c92572ce6e95dc7bb3221feaf2b3aa59a7",
+      "revision": "4057453399be6b9737a1645da46a78acc415c93a",
       "counts": {
         "styleSources": 0,
         "registryFiles": 200,
@@ -551,6 +801,14 @@
         "apps/v4/registry/__components__/radix-rhea.tsx",
         "apps/v4/registry/__components__/radix-sera.tsx",
         "apps/v4/registry/__components__/radix-vega.tsx",
+        "apps/v4/registry/__components__/ui-sdk-luma.tsx",
+        "apps/v4/registry/__components__/ui-sdk-lyra.tsx",
+        "apps/v4/registry/__components__/ui-sdk-maia.tsx",
+        "apps/v4/registry/__components__/ui-sdk-mira.tsx",
+        "apps/v4/registry/__components__/ui-sdk-nova.tsx",
+        "apps/v4/registry/__components__/ui-sdk-rhea.tsx",
+        "apps/v4/registry/__components__/ui-sdk-sera.tsx",
+        "apps/v4/registry/__components__/ui-sdk-vega.tsx",
         "apps/v4/registry/__index__.tsx",
         "apps/v4/registry/_legacy-base-colors.ts",
         "apps/v4/registry/_legacy-colors.ts",
@@ -563,6 +821,7 @@
         "apps/v4/registry/bases/__components__/base.tsx",
         "apps/v4/registry/bases/__components__/index.tsx",
         "apps/v4/registry/bases/__components__/radix.tsx",
+        "apps/v4/registry/bases/__components__/ui-sdk.tsx",
         "apps/v4/registry/bases/__index__.tsx",
         "apps/v4/registry/bases/aria/blocks/_registry.ts",
         "apps/v4/registry/bases/aria/blocks/dashboard-01/components/app-sidebar.tsx",
@@ -659,16 +918,7 @@
         "apps/v4/registry/bases/aria/blocks/preview/index.tsx",
         "apps/v4/registry/bases/aria/blocks/sidebar-01/components/app-sidebar.tsx",
         "apps/v4/registry/bases/aria/blocks/sidebar-01/components/search-form.tsx",
-        "apps/v4/registry/bases/aria/blocks/sidebar-01/components/version-switcher.tsx",
         "apps/v4/registry/bases/aria/blocks/sidebar-01/page.tsx",
-        "apps/v4/registry/bases/aria/blocks/sidebar-02/components/app-sidebar.tsx",
-        "apps/v4/registry/bases/aria/blocks/sidebar-02/components/search-form.tsx",
-        "apps/v4/registry/bases/aria/blocks/sidebar-02/components/version-switcher.tsx",
-        "apps/v4/registry/bases/aria/blocks/sidebar-02/page.tsx",
-        "apps/v4/registry/bases/aria/blocks/sidebar-03/components/app-sidebar.tsx",
-        "apps/v4/registry/bases/aria/blocks/sidebar-03/page.tsx",
-        "apps/v4/registry/bases/aria/blocks/sidebar-04/components/app-sidebar.tsx",
-        "apps/v4/registry/bases/aria/blocks/sidebar-04/page.tsx",
         "apps/v4/registry/bases/aria/registry.ts",
         "apps/v4/registry/calendar.test.ts",
         "apps/v4/registry/config.test.ts",
