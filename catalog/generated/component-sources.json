@@ -2958,11 +2958,6 @@
     },
     {
       "providerId": "magic-ui",
-      "path": "apps/www/registry/magicui/animated-subscribe-button.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
       "path": "apps/www/registry/magicui/animated-theme-toggler.tsx",
       "sourceType": "registry"
     },
@@ -2979,6 +2974,11 @@
     {
       "providerId": "magic-ui",
       "path": "apps/www/registry/magicui/backlight.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/magicui/bento-grid.tsx",
       "sourceType": "registry"
     },
     {
