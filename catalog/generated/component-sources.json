@@ -2048,7 +2048,22 @@
     },
     {
       "providerId": "magic-ui",
+      "path": "apps/www/registry/example/animated-beam-curvature.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
       "path": "apps/www/registry/example/animated-beam-demo.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/animated-beam-glow.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/animated-beam-gradient.tsx",
       "sourceType": "registry"
     },
     {
@@ -2059,6 +2074,36 @@
     {
       "providerId": "magic-ui",
       "path": "apps/www/registry/example/animated-beam-multiple-outputs.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/animated-beam-offsets.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/animated-beam-pulse.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/animated-beam-relay.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/animated-beam-responsive.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/animated-beam-routing.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/animated-beam-speed.tsx",
       "sourceType": "registry"
     },
     {
@@ -2934,51 +2979,6 @@
     {
       "providerId": "magic-ui",
       "path": "apps/www/registry/magicui/animated-circular-progress-bar.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/magicui/animated-gradient-text.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/magicui/animated-grid-pattern.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/magicui/animated-list.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/magicui/animated-shiny-text.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/magicui/animated-theme-toggler.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/magicui/aurora-text.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/magicui/avatar-circles.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/magicui/backlight.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/magicui/bento-grid.tsx",
       "sourceType": "registry"
     },
     {
