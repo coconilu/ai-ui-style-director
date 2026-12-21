@@ -2763,7 +2763,42 @@
     },
     {
       "providerId": "magic-ui",
+      "path": "apps/www/registry/example/shimmer-button-afterburner.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/shimmer-button-aurora.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/shimmer-button-bubblegum.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
       "path": "apps/www/registry/example/shimmer-button-demo.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/shimmer-button-glossy.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/shimmer-button-jackpot.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/shimmer-button-sonar.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/shimmer-button-titanium.tsx",
       "sourceType": "registry"
     },
     {
@@ -2943,42 +2978,7 @@
     },
     {
       "providerId": "magic-ui",
-      "path": "apps/www/registry/example/video-text-demo.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/example/warp-background-demo.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/example/word-rotate-demo.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
       "path": "apps/www/registry/index.ts",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/lib/utils.ts",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/magicui/android.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/magicui/animated-beam.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/magicui/animated-circular-progress-bar.tsx",
       "sourceType": "registry"
     },
     {
