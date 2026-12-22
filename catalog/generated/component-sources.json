@@ -2713,12 +2713,77 @@
     },
     {
       "providerId": "magic-ui",
+      "path": "apps/www/registry/example/rainbow-button-dispersion.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/rainbow-button-fluted.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/rainbow-button-intelligence.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/rainbow-button-mesh.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/rainbow-button-oil-slick.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/rainbow-button-projection.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
       "path": "apps/www/registry/example/retro-grid-demo.tsx",
       "sourceType": "registry"
     },
     {
       "providerId": "magic-ui",
+      "path": "apps/www/registry/example/ripple-button-arcade.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
       "path": "apps/www/registry/example/ripple-button-demo.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/ripple-button-shader-contour.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/ripple-button-shader-ember.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/ripple-button-shader-liquid.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/ripple-button-shader-matrix.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/ripple-button-shader-mercury.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/ripple-button-shader-prism.tsx",
       "sourceType": "registry"
     },
     {
@@ -2909,71 +2974,6 @@
     {
       "providerId": "magic-ui",
       "path": "apps/www/registry/example/text-animate-demo-9.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/example/text-animate-demo.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/example/text-reveal-demo.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/example/tweet-card-demo.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/example/tweet-card-images.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/example/tweet-card-meta-preview.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/example/typing-animation-demo-2.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/example/typing-animation-demo-3.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/example/typing-animation-demo-4.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/example/typing-animation-demo-5.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/example/typing-animation-demo-6.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/example/typing-animation-demo-7.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/example/typing-animation-demo-8.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/example/typing-animation-demo.tsx",
       "sourceType": "registry"
     },
     {
