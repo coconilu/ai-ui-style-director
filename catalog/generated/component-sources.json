@@ -2003,6 +2003,16 @@
     },
     {
       "providerId": "magic-ui",
+      "path": ".agents/skills/registry-component/SKILL.md",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": ".claude/skills/registry-component/SKILL.md",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
       "path": "apps/www/lib/registry.ts",
       "sourceType": "registry"
     },
@@ -2453,6 +2463,21 @@
     },
     {
       "providerId": "magic-ui",
+      "path": "apps/www/registry/example/globe-destinations.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/globe-horizon.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/globe-payments.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
       "path": "apps/www/registry/example/glyph-matrix-demo.tsx",
       "sourceType": "registry"
     },
@@ -2603,6 +2628,11 @@
     },
     {
       "providerId": "magic-ui",
+      "path": "apps/www/registry/example/marquee-captions.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
       "path": "apps/www/registry/example/marquee-demo-vertical.tsx",
       "sourceType": "registry"
     },
@@ -2613,7 +2643,37 @@
     },
     {
       "providerId": "magic-ui",
+      "path": "apps/www/registry/example/marquee-drum.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/marquee-integrations.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/marquee-lens.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
       "path": "apps/www/registry/example/marquee-logos.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/marquee-prompts.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/marquee-reviews.tsx",
+      "sourceType": "registry"
+    },
+    {
+      "providerId": "magic-ui",
+      "path": "apps/www/registry/example/marquee-scanner.tsx",
       "sourceType": "registry"
     },
     {
@@ -2914,66 +2974,6 @@
     {
       "providerId": "magic-ui",
       "path": "apps/www/registry/example/striped-pattern-right.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/example/terminal-demo-2.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/example/terminal-demo.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/example/text-3d-flip-demo-2.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/example/text-3d-flip-demo.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/example/text-animate-demo-2.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/example/text-animate-demo-3.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/example/text-animate-demo-4.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/example/text-animate-demo-5.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/example/text-animate-demo-6.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/example/text-animate-demo-7.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/example/text-animate-demo-8.tsx",
-      "sourceType": "registry"
-    },
-    {
-      "providerId": "magic-ui",
-      "path": "apps/www/registry/example/text-animate-demo-9.tsx",
       "sourceType": "registry"
     },
     {
